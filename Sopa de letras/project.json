@@ -1,0 +1,47 @@
+{
+  "title": "Sopa de letras",
+  "date": "2/01/26",
+  "levelCodes": [
+    "BTX"
+  ],
+  "levels": {
+    "es": "Bachillerato (16-18)"
+  },
+  "description": {
+    "es": "Sopa de letras de GeografÃ­a"
+  },
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "mainFile": "sopa de letras.jclic",
+  "activities": 2,
+  "mediaFiles": 13,
+  "totalSize": 150220,
+  "files": [
+    "Crucigrama.jclic",
+    "Crucigrama.jclic.js",
+    "camboya.png",
+    "descarga.jpg",
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "nepal.jpg",
+    "project-cover-sopa_de_letras.jpg",
+    "project-cover.jpg",
+    "project-thumb-sopa_de_letras.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "rusia.jpg",
+    "sopa de letras.jclic",
+    "sopa de letras.jclic.js",
+    "suiza.jpg",
+    "vaticano.jpg"
+  ]
+}

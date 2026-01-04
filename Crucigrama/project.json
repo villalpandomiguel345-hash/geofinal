@@ -1,0 +1,46 @@
+{
+  "title": "Crucigrama",
+  "author": "Miguel Villalpando (Alumno)",
+  "school": "Escuela Superior de Educación Física",
+  "date": "31/12/25",
+  "areaCodes": [
+    "ef",
+    "div"
+  ],
+  "areas": {
+    "es": "Educación física, Diversos"
+  },
+  "levelCodes": [
+    "BTX"
+  ],
+  "levels": {
+    "es": "Bachillerato (16-18)"
+  },
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "cover": "descarga.jpg",
+  "thumbnail": "descarga.jpg",
+  "mainFile": "crucigrama.jclic",
+  "activities": 1,
+  "mediaFiles": 7,
+  "totalSize": 120678,
+  "files": [
+    "camboya.png",
+    "crucigrama.jclic",
+    "crucigrama.jclic.js",
+    "descarga.jpg",
+    "imsmanifest.xml",
+    "index.html",
+    "islandia-resized.jpg",
+    "nepal.jpg",
+    "project.json",
+    "rusia.jpg",
+    "suiza.jpg",
+    "vaticano.jpg"
+  ]
+}

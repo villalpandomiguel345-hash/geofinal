@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicProject name="rompecabezas" version="0.1.3">
+ <settings>
+  <title>Rompecabezas</title>
+  <revision description="created" date="1/3/26" />
+  <descriptors />
+  <meta_langs>es</meta_langs>
+  <descriptions>
+   <description language="es" />
+  </descriptions>
+  <license type="by-nc-sa" url="https://creativecommons.org/licenses/by-nc-sa/4.0" />
+ </settings>
+ <sequence>
+  <item id="start" name="rompecabezas" />
+ </sequence>
+ <activities>
+  <activity class="@puzzles.DoublePuzzle" name="rompecabezas" code="">
+   <description />
+   <messages />
+   <settings margin="8" dragCells="true" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xC0C0C0" border="true" />
+   </settings>
+   <cells rows="3" cols="4" border="true" image="continente-01-resized.jpg">
+    <style />
+    <shaper class="@Rectangular" cols="4" rows="3" />
+   </cells>
+   <scramble times="31" />
+   <layout position="AB" />
+  </activity>
+ </activities>
+ <mediaBag>
+  <media name="continente-01-resized.jpg" file="continente-01-resized.jpg" />
+ </mediaBag>
+</JClicProject>
+

@@ -1,0 +1,46 @@
+{
+  "title": "Rompecabezas",
+  "date": "3/01/26",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "rompecabezas.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 5,
+  "mediaFiles": 20,
+  "totalSize": 232881,
+  "files": [
+    "camboya-crucigramageo.png",
+    "camboya.png",
+    "continente-01-resized.jpg",
+    "crucigramageo.jclic",
+    "crucigramageo.jclic.js",
+    "descarga-crucigramageo.jpg",
+    "descarga.jpg",
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "nepal-crucigramageo.jpg",
+    "nepal.jpg",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "rompecabezas.jclic",
+    "rompecabezas.jclic.js",
+    "rusia-crucigramageo.jpg",
+    "rusia.jpg",
+    "sopa_de_letras.jclic",
+    "sopa_de_letras.jclic.js",
+    "suiza-crucigramageo.jpg",
+    "suiza.jpg",
+    "vaticano-crucigramageo.jpg",
+    "vaticano.jpg"
+  ]
+}
